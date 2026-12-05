@@ -175,6 +175,7 @@ Platform Engineering is the discipline of designing and building toolchains and 
 - [Grafana](https://grafana.com/) - Multi-platform analytics and monitoring.
 - [Datadog](https://www.datadoghq.com/) - Monitoring and security platform.
 - [New Relic](https://newrelic.com/) - Observability platform.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted website availability and expiry monitoring with public status pages.
 - [Thanos](https://thanos.io/) - Highly available Prometheus setup.
 
 ### Distributed Tracing
