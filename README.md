@@ -388,6 +388,7 @@ Leverage AI and machine learning to automate platform operations and improve dev
 
 ### Automation Platforms
 - [Ansible](https://www.ansible.com/) - IT automation platform.
+- [ProPR](https://propr.dev/) - Runs GitHub issues in parallel through coding agents isolated in Docker containers and Git worktrees, then opens pull requests for review.
 - [Terraform Cloud](https://cloud.hashicorp.com/products/terraform) - Infrastructure automation as a service.
 - [Zapier for DevOps](https://zapier.com/) - Workflow automation.
 - [n8n](https://n8n.io/) - Workflow automation platform.
