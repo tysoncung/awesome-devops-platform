@@ -115,6 +115,7 @@ Platform Engineering is the discipline of designing and building toolchains and 
 - [Ansible](https://www.ansible.com/) - Automation platform.
 - [Terragrunt](https://terragrunt.gruntwork.io/) - Terraform wrapper for DRY configurations.
 - [Terramate](https://terramate.io/) - Terraform orchestration and code generation.
+- [oxid](https://github.com/ops0-ai/oxid) - Terraform and OpenTofu engine with per-resource state and locks in SQLite or PostgreSQL.
 
 ### Policy as Code
 - [Open Policy Agent](https://www.openpolicyagent.org/) - Policy engine for cloud native environments.
