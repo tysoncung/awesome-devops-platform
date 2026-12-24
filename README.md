@@ -207,6 +207,7 @@ Platform Engineering is the discipline of designing and building toolchains and 
 - [Azure Key Vault](https://azure.microsoft.com/en-us/products/key-vault/) - Secrets management for Azure.
 - [Sealed Secrets](https://sealed-secrets.netlify.app/) - Kubernetes controller for sealed secrets.
 - [External Secrets Operator](https://external-secrets.io/) - Integrate external secret management systems.
+- [trstctl](https://github.com/ctlplne/trstctl) - Issues time-limited database credentials and rotates stored secrets on self-hosted infrastructure.
 
 ### Compliance Tools
 - [CloudQuery](https://www.cloudquery.io/) - Cloud asset inventory.
