@@ -87,7 +87,7 @@ Platform Engineering is the discipline of designing and building toolchains and 
 
 ### GitOps Frameworks
 - [Crossplane](https://crossplane.io/) - Cloud native control planes.
-- [Config Sync](https://cloud.google.com/anthos/config-management/docs/config-sync) - Google's GitOps for Kubernetes.
+- [Config Sync](https://docs.cloud.google.com/kubernetes-engine/config-sync/docs/overview) - Google's GitOps for Kubernetes.
 - [Kustomize](https://kustomize.io/) - Kubernetes native configuration management.
 - [Helm](https://helm.sh/) - Package manager for Kubernetes.
 
