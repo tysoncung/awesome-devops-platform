@@ -494,6 +494,7 @@ Enhance developer productivity and satisfaction with specialized tools.
 - [Testcontainers](https://www.testcontainers.org/) - Integration testing with containers.
 - [LocalStack](https://localstack.cloud/) - Local AWS cloud stack.
 - [k6](https://k6.io/) - Load testing for engineering teams.
+- [MiniPerf](https://github.com/MaxoPerf/miniperf) - Runs JMeter, k6, Gatling and Locust load tests from one YAML format and CLI, with shared pass/fail criteria for CI.
 - [Cypress](https://www.cypress.io/) - End-to-end testing framework.
 
 ## Learning Resources
